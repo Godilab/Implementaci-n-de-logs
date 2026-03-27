@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1 class="title">
+  Bienvenido, {{ current_user.name }}
+</h1>
+<p>Tu correo registrado es: {{ current_user.email }}</p>
+<br>
+Si eres administrador puedes entrar al área de <a
+  href="admin">Administrador</a>.<br />
+{% endblock %}

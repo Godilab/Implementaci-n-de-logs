@@ -1,0 +1,8 @@
+Plaintext
+Scripts/
+Lib/
+Include/
+pyvenv.cfg
+__pycache__/
+app_events.log
+.env
